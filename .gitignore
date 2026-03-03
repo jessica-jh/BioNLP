@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# IDE
+.idea/
+.vscode/
+.cursor/
+
+# Outputs (optional: remove if you want to track predictions)
+outputs/
+results/
+
+# Data (optional: ignore if data is large or from external source)
+# data/*.txt
+# data/*.iob2
+
+*.log
+.env
